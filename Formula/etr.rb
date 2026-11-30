@@ -37,8 +37,8 @@
 class Etr < Formula
   desc "Reconnecting remote shell over QUIC"
   homepage "https://github.com/l1a/etr"
-  url "https://github.com/l1a/etr/archive/refs/tags/v0.11.2.tar.gz"
-  sha256 "46a94eed52cd4f8f3d9d4bd0e7739ba709863640f2306bf1003776eb47c0804f"
+  url "https://github.com/l1a/etr/archive/refs/tags/v0.11.6.tar.gz"
+  sha256 "da43a28fee0f55bed1aa201fd356d9e65f7bcf741d90a19dc4b634d9ee740855"
   license "GPL-3.0-only"
   head "https://github.com/l1a/etr.git", branch: "main"
 
